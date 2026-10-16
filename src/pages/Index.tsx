@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, FileText, Layers, Download, Zap } from "lucide-react";
+import { ArrowRight, FileText, FilePen, Layers, Download, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const features = [
@@ -68,6 +68,17 @@ export default function Index() {
             className="px-8 text-base h-12"
           >
             <Link to="/preview">Preview</Link>
+          </Button>
+          <Button
+            size="lg"
+            variant="secondary"
+            asChild
+            className="gap-2 px-8 text-base h-12"
+          >
+            <Link to="/edit-pdf">
+              <FilePen className="w-4 h-4" />
+              Edit PDF
+            </Link>
           </Button>
         </div>
 
